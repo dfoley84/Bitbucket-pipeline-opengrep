@@ -1,0 +1,21 @@
+name: OpenGrep PR SAST Scan
+image: docker.io/davefoley/bitbucket-opengrep:latest
+description: Runs OpenGrep SAST scan on PR diff and posts inline comments on findings.
+category: SECURITY
+repository: https://bitbucket.org/your-workspace/opengrep-pr-scan-pipe
+maintainer:
+  name: David Foley
+  website:
+variables:
+  - name: BB_TOKEN
+    default: ""
+    required: true
+  - name: OPENGREP_CONFIG
+    default: "p/secrets p/owasp-top-ten"
+    required: false
+  - name: FAIL_ON_FINDINGS
+    default: "true"
+    required: false
+  - name: SCAN_CHANGED_FILES_ONLY
+    default: "true"
+    required: false
