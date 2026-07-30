@@ -47,7 +47,7 @@ pipelines:
 | Variable | Required | Default | Description |
 |---|---|---|---|
 | `BB_TOKEN` | **Yes** | — | Bitbucket HTTP Access Token used to authenticate API calls and clone the repository inside the pipe container. Store as a secured pipeline variable. |
-| `OPENGREP_CONFIG` | No | `p/secrets p/owasp-top-ten` | Space-separated list of OpenGrep rule packs or config paths (e.g. `p/python p/secrets`). Each value is passed as a separate `--config` argument. |
+| `OPENGREP_CONFIG` | No | `p/secrets p/owasp-top-ten` | Space-separated list of OpenGrep rule packs or config paths (e.g. `p/python p/secrets`). Each value is passed as a separate `--config` argument quick start on semgrep rules `https://semgrep.dev/explore`. |
 | `FAIL_ON_FINDINGS` | No | `true` | Set to `false` to post comments without failing the pipeline step when findings are present. |
 | `SCAN_CHANGED_FILES_ONLY` | No | `true` | When `true` and running on a PR, only files changed relative to the destination branch merge-base are scanned. Set to `false` to scan the entire repository. |
 
